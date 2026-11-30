@@ -1,4 +1,6 @@
-export default [
+import type { CountryCode } from "../types";
+
+const countryCodes: CountryCode[] = [
   {
     country: "Afghanistan",
     iso2: "AF",
@@ -1572,3 +1574,5 @@ export default [
     numeric: "716",
   },
 ];
+
+export default countryCodes;

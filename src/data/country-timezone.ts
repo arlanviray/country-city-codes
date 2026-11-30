@@ -1,4 +1,6 @@
-export default [
+import type { CountryTimezone } from "../types";
+
+const countryTimezones: CountryTimezone[] = [
   {
     utc: "UTC-11",
     timezone: "Pacific/Midway",
@@ -4462,3 +4464,5 @@ export default [
     major_cities: [],
   },
 ];
+
+export default countryTimezones;
