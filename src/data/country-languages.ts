@@ -1,4 +1,6 @@
-export default [
+import type { CountryLanguages } from "../types";
+
+const countryLanguages: CountryLanguages[] = [
   {
     country: "Afghanistan",
     languages: ["Balochi", "Dari", "Pashto", "Turkmenian", "Uzbek"],
@@ -1481,3 +1483,5 @@ export default [
     languages: ["English", "Ndebele", "Nyanja", "Shona"],
   },
 ];
+
+export default countryLanguages;

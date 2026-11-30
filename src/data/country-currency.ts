@@ -1,4 +1,6 @@
-export default [
+import type { CountryCurrency } from "../types";
+
+const countryCurrencies: CountryCurrency[] = [
   {
     country: "Afghanistan",
     currency_name: "Afghanistan Afghani",
@@ -1280,3 +1282,5 @@ export default [
     currency_code: "ZWD",
   },
 ];
+
+export default countryCurrencies;
