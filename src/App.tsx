@@ -6,10 +6,14 @@ import Header from "./components/Header";
 import type { City } from "./types";
 import { fetchWeather, type Weather } from "./weather";
 
-/** Date and time in a city's timezone, e.g. "30 November 2026 at 19:05" */
-export const localTime = (timezone?: string, now = new Date()) =>
+/** Date and time in a city's timezone, in the visitor's locale by default */
+export const localTime = (
+  timezone?: string,
+  now = new Date(),
+  locale: string | string[] = [],
+) =>
   timezone
-    ? new Intl.DateTimeFormat([], {
+    ? new Intl.DateTimeFormat(locale, {
         dateStyle: "long",
         timeStyle: "short",
         timeZone: timezone,
